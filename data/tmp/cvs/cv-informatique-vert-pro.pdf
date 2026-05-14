@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- PDFTron PDFNet Generated! Version: 7.1.0.741 -->
+<!--UserId:497b0c3e-a6d5-47b9-9332-cbed66d66e6c,DocId:70b7bac7-7cc0-4a9b-8683-76a3a161e964,SkinCD:MLI1,SDCL:#008e6e-->
+<svg style="background: #fff" version="1.1" width="595px" height="842px" viewBox="0 0 595 842" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:cs="svg" xml:space="preserve">
+  <style type="text/css">
+.ps00{stroke:#008D6D;fill:none}
+.ps06{fill:#000000}
+.ps03{fill:#000000}
+.ps08{fill:#008E6D}
+.ps09{fill:#008E6D}
+.ps07{fill:#46464E}
+.ps04{fill:#46464E}
+.ps010{fill:#D4D5D5}
+.ps05{fill:#FFFFFF}
+.ps02{fill:#FFFFFF}
+.ps01{fill:none}
+.ps10{stroke-width:224}
+.ps22{letter-spacing:0;word-spacing:0;font-family:'Arial';font-size:14px;font-weight:600}
+.ps21{letter-spacing:0;word-spacing:0;font-family:'Arial';font-size:17.33px;font-weight:600}
+.ps23{letter-spacing:0;word-spacing:0;font-family:'Arial';font-size:25.33px;font-weight:600}
+.ps24{letter-spacing:0;word-spacing:0;font-family:'Arial';font-size:50.66px;font-weight:600}
+.ps20{letter-spacing:0;word-spacing:0;font-family:'Arial';font-size:14px}
+.ps25{letter-spacing:0;word-spacing:0;font-family:'Arial';font-size:16px}</style>
+<clipPath id="clp1">
+<rect width="595" height="842" />
+</clipPath>
+<g clip-path="url(#clp1)" transform="matrix(1 0 0 -1 0 842)">
+<g>
+<path d="M-112 -112 L112 -112 L112 954 L-112 954 Z" class="ps00 ps10" />
+</g>
+<g>
+<clipPath id="clp2">
+<path d="M0 25 L595 25 L595 842 L0 842 Z" />
+</clipPath>
+<g clip-path="url(#clp2)">
+<g transform="matrix(1.334 0 0 1.332 0 25)">
+<clipPath id="clp3">
+<rect width="446" height="613" />
+</clipPath>
+<g clip-path="url(#clp3)">
+<g transform="matrix(1 0 0 -1 0 613)">
+<g class="ps01">
+<clipPath id="clp4" clip-rule="evenodd">
+<path d="M0 0 L446 0 L446 612.48 L0 612.48 Z" />
+</clipPath>
+<g clip-path="url(#clp4)">
+<g class="ps01">
+<g transform="matrix(0.562 0 0 0.562 0 0)">
+<path d="M46 291 L272 291 L272 292 L46 292 Z" class="ps02" />
+<path d="M46 430 L272 430 L272 431 L46 431 Z" class="ps02" />
+<path d="M46 571 L272 571 L272 572 L46 572 Z" class="ps02" />
+<path d="M46 670 L272 670 L272 671 L46 671 Z" class="ps02" />
+<path d="M324 133 L747 133 L747 140 L324 140 Z" class="ps03" />
+<path d="M324 362 L747 362 L747 363 L324 363 Z" class="ps03" />
+<path d="M324 906 L747 906 L747 907 L324 907 Z" class="ps03" />
+<text transform="matrix(1 0 0 1 637.218 407)"><tspan class="ps04 ps20" xml:space="preserve">03/2017 - Actuel</tspan></text><text transform="matrix(1 0 0 1 627.75 636)"><tspan class="ps04 ps20" xml:space="preserve">04/2013 - 02/2017</tspan></text><text transform="matrix(1 0 0 1 46 310)"><tspan class="ps02 ps21" xml:space="preserve">COORDONNÉES</tspan></text>
+</g>
+</g>
+</g>
+</g>
+<g class="ps01">
+<clipPath id="clp5" clip-rule="evenodd">
+<path d="M25.871 181.1 L36.557 181.1 L36.557 191.22 L25.871 191.22 Z" />
+</clipPath>
+<g clip-path="url(#clp5)">
+<g class="ps01">
+<g transform="matrix(0.712 0 0 0.674 27.296 181.099)">
+<path d="M5.390 9.105 C3.337 9.110 1.661 7.444 1.655 5.390 C1.649 3.337 3.316 1.660 5.370 1.655 C7.423 1.649 9.099 3.316 9.105 5.370 C9.111 7.423 7.444 9.099 5.390 9.105 ZM5.365 -0.000 C2.398 0.007 -0.008 2.428 -0.000 5.395 C0.003 6.606 0.399 7.748 1.145 8.699 L5.404 14.127 L9.633 8.675 C10.374 7.721 10.764 6.576 10.761 5.365 C10.753 2.399 8.332 -0.008 5.365 -0.000 ZM5.799 7.035 L4.971 7.037 L4.967 5.795 L3.725 5.798 L3.723 4.971 L4.965 4.967 L4.962 3.726 L5.789 3.723 L5.793 4.965 L7.034 4.961 L7.037 5.789 L5.795 5.793 L5.799 7.035 ZM5.372 2.483 C3.775 2.487 2.479 3.791 2.483 5.388 C2.487 6.985 3.791 8.281 5.388 8.277 C6.985 8.273 8.281 6.969 8.277 5.372 C8.273 3.775 6.969 2.479 5.372 2.483 Z" class="ps02" />
+</g>
+</g>
+</g>
+</g>
+<g class="ps01">
+<clipPath id="clp6" clip-rule="evenodd">
+<path d="M0 0 L446 0 L446 612.48 L0 612.48 Z" />
+</clipPath>
+<g clip-path="url(#clp6)">
+<g class="ps01">
+<g transform="matrix(0.562 0 0 0.562 0 0)">
+<text transform="matrix(1 0 0 1 77.328 336)"><tspan class="ps05 ps20" xml:space="preserve">67100, Strasbourg</tspan></text></g>
+</g>
+</g>
+</g>
+<g class="ps01">
+<clipPath id="clp7" clip-rule="evenodd">
+<path d="M25.871 196.29 L36.557 196.29 L36.557 206.97 L25.871 206.97 Z" />
+</clipPath>
+<g clip-path="url(#clp7)">
+<g class="ps01">
+<g transform="matrix(0.890 0 0 0.890 25.871 196.285)">
+<path d="M10.8 8.799 C9.638 8.799 8.532 8.547 7.512 8.048 C7.416 8.000 7.305 7.995 7.205 8.030 C7.104 8.065 7.022 8.139 6.975 8.234 L6.347 9.536 C4.720 8.627 3.372 7.281 2.465 5.654 L3.766 5.024 C3.862 4.977 3.935 4.895 3.970 4.794 C4.005 4.694 3.998 4.584 3.951 4.487 C3.453 3.467 3.199 2.361 3.199 1.199 C3.199 0.978 3.021 0.800 2.800 0.800 L0.400 0.800 C0.178 0.800 6e-005 0.978 6e-005 1.199 C6e-005 7.155 4.845 12 10.8 12 C11.021 12 11.2 11.821 11.2 11.6 L11.2 9.200 C11.2 8.979 11.021 8.799 10.8 8.799M6.400 -0.000 C6.178 -0.000 6.000 0.179 6.000 0.399 C6.000 0.620 6.178 0.800 6.400 0.800 C9.047 0.800 11.2 2.952 11.2 5.600 C11.2 5.820 11.379 5.999 11.6 5.999 C11.821 5.999 12 5.820 12 5.600 C12 2.511 9.487 -0.000 6.400 -0.000M6.400 1.599 C6.178 1.599 6.000 1.779 6.000 2.000 C6.000 2.220 6.178 2.399 6.400 2.399 C8.164 2.399 9.600 3.835 9.600 5.600 C9.600 5.820 9.778 5.999 10 5.999 C10.221 5.999 10.4 5.820 10.4 5.600 C10.4 3.394 8.605 1.599 6.400 1.599M6.400 3.200 C6.178 3.200 6.000 3.378 6.000 3.599 C6.000 3.821 6.178 3.999 6.400 3.999 C7.282 3.999 7.999 4.717 7.999 5.600 C7.999 5.820 8.179 5.999 8.400 5.999 C8.620 5.999 8.800 5.820 8.800 5.600 C8.800 4.276 7.723 3.200 6.400 3.200" class="ps02" />
+</g>
+</g>
+</g>
+</g>
+<g class="ps01">
+<clipPath id="clp8" clip-rule="evenodd">
+<path d="M0 0 L446 0 L446 612.48 L0 612.48 Z" />
+</clipPath>
+<g clip-path="url(#clp8)">
+<g class="ps01">
+<g transform="matrix(0.562 0 0 0.562 0 0)">
+<text transform="matrix(1 0 0 1 77 364)"><tspan class="ps05 ps20" xml:space="preserve">06 33 65 98 54</tspan></text>
+</g>
+</g>
+</g>
+</g>
+<g class="ps01">
+<clipPath id="clp9" clip-rule="evenodd">
+<path d="M25.871 212.03 L36.557 212.03 L36.557 222.72 L25.871 222.72 Z" />
+</clipPath>
+<g clip-path="url(#clp9)">
+<g class="ps01">
+<g transform="matrix(0.890 0 0 0.890 25.871 212.032)">
+<path d="M11.842 0.069 C11.728 -0.012 11.577 -0.022 11.452 0.042 L0.201 5.917 C0.068 5.986 -0.009 6.128 0.000 6.278 C0.012 6.428 0.111 6.556 0.253 6.605 L3.380 7.673 L10.042 1.979 L4.887 8.188 L10.129 9.980 C10.168 9.992 10.209 10 10.25 10 C10.318 10 10.386 9.981 10.445 9.945 C10.54 9.887 10.605 9.790 10.621 9.680 L11.996 0.430 C12.017 0.290 11.958 0.151 11.842 0.069 ZM4.374 8.806 L6.408 9.500 L5.052 11.347 C4.979 11.445 4.866 11.5 4.749 11.5 C4.710 11.5 4.671 11.494 4.632 11.482 C4.479 11.431 4.374 11.287 4.374 11.125 L4.374 8.806 Z" class="ps02" />
+</g>
+</g>
+</g>
+</g>
+<g class="ps01">
+<clipPath id="clp10" clip-rule="evenodd">
+<path d="M0 0 L446 0 L446 612.48 L0 612.48 Z" />
+</clipPath>
+<g clip-path="url(#clp10)">
+<g class="ps01">
+<g transform="matrix(0.562 0 0 0.562 0 0)">
+<text transform="matrix(1 0 0 1 77 392)"><tspan class="ps05 ps20" xml:space="preserve">antoinemichel@exemple.com</tspan></text>
+<text transform="matrix(1 0 0 1 46 448)"><tspan class="ps05 ps21" xml:space="preserve">FORMATION</tspan></text>
+<text transform="matrix(1 0 0 1 46 475)"><tspan class="ps05 ps22" xml:space="preserve">Licence technologique </tspan></text>
+<text transform="matrix(1 0 0 1 197.562 475)"><tspan class="ps05 ps20">:</tspan></text>
+<text transform="matrix(1 0 0 1 46 496)"><tspan class="ps05 ps20" xml:space="preserve">Informatique, 09/2010 – 04/2013</tspan></text><text transform="matrix(1 0 0 1 46 517)"><tspan class="ps05 ps22" xml:space="preserve">Université de Strasbourg</tspan></text>
+<text transform="matrix(1 0 0 1 210.281 517)"><tspan xml:space="preserve" class="ps05 ps20"> –</tspan></text>
+<text transform="matrix(1 0 0 1 46 538)"><tspan class="ps05 ps20" xml:space="preserve">Strasbourg</tspan></text>
+<text transform="matrix(1 0 0 1 46 589)"><tspan class="ps05 ps21" xml:space="preserve">CENTRES D'INTÉRÊT</tspan></text>
+<text transform="matrix(1 0 0 1 46 616)"><tspan class="ps05 ps20" xml:space="preserve">Drones et avions </tspan></text><text transform="matrix(1 0 0 1 46 637)"><tspan class="ps05 ps20" xml:space="preserve">Danse cubanaise</tspan></text>
+<text transform="matrix(1 0 0 1 46 688)"><tspan class="ps05 ps21" xml:space="preserve">COMPÉTENCES</tspan></text>
+<text transform="matrix(1 0 0 1 56.656 715)"><tspan class="ps05 ps20" xml:space="preserve">Formation des utilisateurs</tspan></text>
+<text transform="matrix(1 0 0 1 56.656 736)"><tspan class="ps05 ps20" xml:space="preserve">Configuration matérielle et</tspan></text>
+<text transform="matrix(1 0 0 1 56.656 757)"><tspan class="ps05 ps20" xml:space="preserve">réseaux</tspan></text>
+<text transform="matrix(1 0 0 1 56.656 778)"><tspan class="ps05 ps20" xml:space="preserve">Assistance informatique à</tspan></text>
+<text transform="matrix(1 0 0 1 56.656 799)"><tspan class="ps05 ps20" xml:space="preserve">distance</tspan></text>
+<text transform="matrix(1 0 0 1 56.656 820)"><tspan class="ps05 ps20" xml:space="preserve">Gestion de parc informatique</tspan></text>
+<text transform="matrix(1 0 0 1 324 116)"><tspan class="ps06 ps23" xml:space="preserve">Technicien informatique</tspan></text>
+<text transform="matrix(1 0 0 1 324 197)"><tspan class="ps06 ps21" xml:space="preserve">PROFIL PROFESSIONNEL</tspan></text>
+<text transform="matrix(1 0 0 1 324 224)"><tspan class="ps07 ps20" xml:space="preserve">Professionnel doté d'un grand sens de l'organisation et d'une</tspan></text>
+<text transform="matrix(1 0 0 1 324 245)"><tspan class="ps07 ps20" xml:space="preserve">solide connaissance de l'informatique et du service client, je</tspan></text>
+<text transform="matrix(1 0 0 1 324 266)"><tspan class="ps07 ps20" xml:space="preserve">désire évoluer au sein de votre entreprise. Je sais m'intégrer</tspan></text>
+<text transform="matrix(1 0 0 1 324 287)"><tspan class="ps07 ps20" xml:space="preserve">sans difficultés dans de nouveaux contextes de travail grâce à</tspan></text>
+<text transform="matrix(1 0 0 1 324 308)"><tspan class="ps07 ps20" xml:space="preserve">un véritable esprit d'équipe et à d'excellentes capacités</tspan></text>
+<text transform="matrix(1 0 0 1 324 329)"><tspan class="ps07 ps20" xml:space="preserve">d'écoute et de communication.</tspan></text>
+<text transform="matrix(1 0 0 1 324 380)"><tspan class="ps06 ps21" xml:space="preserve">PARCOURS PROFESSIONNEL</tspan></text>
+<text transform="matrix(1 0 0 1 324 407)"><tspan class="ps07 ps22" xml:space="preserve">Technicien informatique</tspan></text>
+<text transform="matrix(1 0 0 1 324 428)"><tspan class="ps07 ps22" xml:space="preserve">À mon compte</tspan></text>
+<text transform="matrix(1 0 0 1 422.546 428)"><tspan xml:space="preserve" class="ps07 ps20"> - Strasbourg - Freelance</tspan></text><text transform="matrix(1 0 0 1 324 636)"><tspan class="ps07 ps22" xml:space="preserve">Technicien informatique</tspan></text>
+<text transform="matrix(1 0 0 1 324 657)"><tspan class="ps07 ps22" xml:space="preserve">LeBonChoix</tspan></text>
+<text transform="matrix(1 0 0 1 405.312 657)"><tspan xml:space="preserve" class="ps07 ps20"> - Strasbourg - CDI</tspan></text><text transform="matrix(1 0 0 1 324 925)"><tspan class="ps06 ps21" xml:space="preserve">LANGUES</tspan></text>
+</g>
+</g>
+<g class="ps01">
+<g transform="matrix(127.107 0 0 -126.544 25.871 145.104)">
+<image width="1" height="1" transform="matrix(1 0 0 -1 0 1)" preserveAspectRatio="none" image-rendering="optimizeSpeed" xlink:href="data:image/jpg;base64, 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" />
+</g>
+</g>
+<g class="ps01">
+<g transform="matrix(0.562 0 0 0.562 0 0)">
+<text transform="matrix(1 0 0 1 324 76)"><tspan class="ps08 ps24" xml:space="preserve">Antoine Michel</tspan></text><text transform="matrix(1 0 0 1 335.984 456)"><tspan class="ps07 ps20" xml:space="preserve">Assistance technique à distance, pose du diagnostic,</tspan></text>
+<text transform="matrix(1 0 0 1 335.984 477)"><tspan class="ps07 ps20" xml:space="preserve">résolution des problèmes et mise à jour du registre</tspan></text>
+<text transform="matrix(1 0 0 1 335.984 498)"><tspan class="ps07 ps20" xml:space="preserve">d'intervention.</tspan></text>
+<text transform="matrix(1 0 0 1 324 458)"><tspan class="ps07 ps25">•</tspan></text>
+<text transform="matrix(1 0 0 1 335.984 519)"><tspan class="ps07 ps20" xml:space="preserve">Installation de nouveaux matériels et équipements</tspan></text>
+<text transform="matrix(1 0 0 1 335.984 540)"><tspan class="ps07 ps20" xml:space="preserve">informatiques (logiciels, antivirus, imprimantes, ordinateurs</tspan></text>
+<text transform="matrix(1 0 0 1 335.984 561)"><tspan class="ps07 ps20" xml:space="preserve">…), réalisation des mises à jour.</tspan></text>
+<text transform="matrix(1 0 0 1 324 521)"><tspan class="ps07 ps25">•</tspan></text>
+<text transform="matrix(1 0 0 1 335.984 582)"><tspan class="ps07 ps20" xml:space="preserve">Formation des clients à la prise en main des équipements</tspan></text>
+<text transform="matrix(1 0 0 1 335.984 603)"><tspan class="ps07 ps20" xml:space="preserve">informatiques.</tspan></text>
+<text transform="matrix(1 0 0 1 324 584)"><tspan class="ps07 ps25">•</tspan></text>
+<text transform="matrix(1 0 0 1 335.984 684)"><tspan class="ps07 ps20" xml:space="preserve">Diagnostic et résolution des incidents sur logiciels,</tspan></text>
+<text transform="matrix(1 0 0 1 335.984 705)"><tspan class="ps07 ps20" xml:space="preserve">matériels, systèmes, téléphonie et réseaux.</tspan></text>
+<text transform="matrix(1 0 0 1 324 687)"><tspan class="ps07 ps25">•</tspan></text>
+<text transform="matrix(1 0 0 1 335.984 726)"><tspan class="ps07 ps20" xml:space="preserve">Résolution rapide et efficace des tickets d'intervention afin</tspan></text>
+<text transform="matrix(1 0 0 1 335.984 747)"><tspan class="ps07 ps20" xml:space="preserve">de limiter l'interruption du service et de garantir la</tspan></text>
+<text transform="matrix(1 0 0 1 335.984 768)"><tspan class="ps07 ps20" xml:space="preserve">satisfaction clients.</tspan></text>
+<text transform="matrix(1 0 0 1 324 729)"><tspan class="ps07 ps25">•</tspan></text>
+<text transform="matrix(1 0 0 1 335.984 789)"><tspan class="ps07 ps20" xml:space="preserve">Contribution aux évolutions stratégiques de l'informatique</tspan></text>
+<text transform="matrix(1 0 0 1 335.984 810)"><tspan class="ps07 ps20" xml:space="preserve">dans l'entreprise concernant notamment les politiques de</tspan></text>
+<text transform="matrix(1 0 0 1 335.984 831)"><tspan class="ps07 ps20" xml:space="preserve">mot de passe et le RGPD.</tspan></text>
+<text transform="matrix(1 0 0 1 324 792)"><tspan class="ps07 ps25">•</tspan></text>
+<text transform="matrix(1 0 0 1 335.984 852)"><tspan class="ps07 ps20" xml:space="preserve">Renseignement des utilisateurs sur les bonnes pratiques en</tspan></text>
+<text transform="matrix(1 0 0 1 335.984 873)"><tspan class="ps07 ps20" xml:space="preserve">matière de sécurité informatique.</tspan></text>
+<text transform="matrix(1 0 0 1 324 855)"><tspan class="ps07 ps25">•</tspan></text>
+<text transform="matrix(1 0 0 1 324 951)"><tspan class="ps07 ps22" xml:space="preserve">Français</tspan></text>
+<text transform="matrix(1 0 0 1 324 982)"><tspan class="ps07 ps20" xml:space="preserve">Langue maternelle</tspan></text>
+<path d="M324 960 L522 960 L522 966 L324 966 Z" class="ps09 ps20" />
+<text transform="matrix(1 0 0 1 542.265 951)"><tspan class="ps04 ps22">A</tspan>
+<tspan x="10.107" class="ps04 ps22">n</tspan>
+<tspan x="19.221" class="ps04 ps22">g</tspan>
+<tspan x="28.16" class="ps04 ps22">l</tspan>
+<tspan x="32.203" class="ps04 ps22">a</tspan>
+<tspan x="40.309" class="ps04 ps22">i</tspan>
+<tspan x="44.352" class="ps04 ps22">s</tspan>
+</text>
+<text transform="matrix(1 0 0 1 542.265 982)"><tspan class="ps04 ps20">I</tspan>
+<tspan x="3.930" class="ps04 ps20">n</tspan>
+<tspan x="12.965" class="ps04 ps20">t</tspan>
+<tspan x="19.072" class="ps04 ps20">e</tspan>
+<tspan x="27.307" class="ps04 ps20">r</tspan>
+<tspan x="33.221" class="ps04 ps20">m</tspan>
+<tspan x="46.32" class="ps04 ps20">é</tspan>
+<tspan x="54.555" class="ps04 ps20">d</tspan>
+<tspan x="63.477" class="ps04 ps20">i</tspan>
+<tspan x="67.168" class="ps04 ps20">a</tspan>
+<tspan x="75.323" class="ps04 ps20">i</tspan>
+<tspan x="79.013" class="ps04 ps20">r</tspan>
+<tspan x="84.72" class="ps04 ps20">e</tspan>
+</text>
+<path d="M542 960 L740 960 L740 966 L542 966 Z" class="ps010 ps20" />
+<path d="M542 960 L641 960 L641 966 L542 966 Z" class="ps09 ps20" />
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</svg>
